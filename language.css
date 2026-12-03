@@ -1,0 +1,5 @@
+.language-switch { display:flex; align-items:center; gap:0.35rem; margin-left:auto; font-size:0.8rem; }
+.language-switch a { display:inline-flex; align-items:center; min-height:44px; padding:0 0.15rem; }
+.language-switch a[aria-current] { text-decoration:underline; text-underline-offset:0.25em; font-weight:700; }
+@media (min-width:851px) { .language-switch { order:3; margin-left:0; } }
+@media (min-width:851px) and (max-width:1080px) { .nav-wrap { gap:10px; } .nav { gap:10px; } }
